@@ -27,6 +27,8 @@ both: impossible weather, then a city that is kind to its commuters.
 
 from pathlib import Path
 
+# Port Quill is invented — a harbour city that exists only in this forecast.
+# Bounty cap is 140 characters; this line uses 124, leaving room for the twist.
 TEXT = "Port Quill: light rain of ink, 12°C. Umbrellas open themselves out of respect, and the 8:15 ferry finally waits for someone."
 
 OUT = Path("/output/entry.txt")
